@@ -1,1 +1,1 @@
-window.MUASHIR_API = "";
+window.MUASHIR_API = "https://nhs-para-lab-raised.trycloudflare.com";
