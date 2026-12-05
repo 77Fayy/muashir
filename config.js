@@ -1,0 +1,1 @@
+window.MUASHIR_API = "";
